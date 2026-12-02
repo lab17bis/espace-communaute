@@ -3,6 +3,9 @@
 Les fichiers de l'espace évoluent sans casser ce qui existe : un document déjà importé garde son fonctionnement.
 
 
+## 2026-12-02 (espace relié d'emblée)
+- Fichiers `.grist` reliés d'emblée : colonnes de lien vers l'annuaire (points, actions, rencontres) et `Retours.Groupe_fiche` (le groupe choisi dans le formulaire relié à la table `Groupes`).
+
 ## 2026-11-28 (document public)
 - Sécurité : les ressources non publiées (colonne `publie` décochée) ne sont plus lisibles sans compte quand le document est rendu public pour la page publique du catalogue. Règle d'accès ajoutée aux deux fichiers `.grist`.
 ## 2026-11-28 (noms des éditeurs)
