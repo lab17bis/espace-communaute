@@ -61,6 +61,12 @@ Les réglages sont enregistrés dans le document. Ils partagent les mêmes régl
 
 Les deux fichiers `.grist` arrivent **reliés** : les noms saisis dans les rencontres, les points et les actions sont reliés à leur fiche de l'annuaire (`…_fiche`, `Participants_fiches`), et chaque rencontre et chaque retour sont reliés à leur groupe (`Reunions.Groupe_fiche`, `Retours.Groupe_fiche`). Le texte saisi est toujours gardé. Dans grist-graphe, les sources de liens détectées (même groupe, présents à une même rencontre) s'ajoutent d'un clic.
 
+## Statistiques de visite et émargement
+
+Chaque widget a un onglet *Statistiques* : les visites des pages du document (pages publiques et vues dans Grist) par jour, par heure et par page. Une mise en route d'un clic par document, puis un lien à coller ; rien qui identifie une personne. Le détail est dans le README de chaque widget.
+
+L'onglet *Émargement* d'une rencontre (grist-reunion, page *Rencontres*) remplit la table `Presences` d'un clic par personne : les membres attendus sont proposés d'office, et la page *Feuilles de présence* comme les indicateurs de présence en profitent.
+
 ## Données et droits d'accès
 
 L'espace contient les **règles d'accès de l'annuaire** sur `Personnes`, `Structures` et `Comptes` : propriétaires et gestionnaires de l'annuaire gèrent les fiches, les éditeurs modifient la leur et celles qu'ils ont créées, les lecteurs consultent, un visiteur anonyme ne voit aucune personne. Les autres tables (présences, liens entre acteurs, groupes) restent accessibles à toute personne invitée : n'invitez que les personnes qui animent ou coordonnent la communauté, et adaptez au besoin les *Permissions avancées*. Le questionnaire de retour ne demande ni nom ni adresse : les retours sont anonymes. Le formulaire de proposition permet seulement **d'ajouter** une ressource, non publiée. Les colonnes `Influence` et `Interet` ne sont proposées que pour les structures : qualifier des personnes nommées est un traitement de données personnelles, à éviter ou à encadrer.

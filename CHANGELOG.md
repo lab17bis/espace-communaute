@@ -3,6 +3,11 @@
 Les fichiers de l'espace évoluent sans casser ce qui existe : un document déjà importé garde son fonctionnement.
 
 
+## 2026-12-03 (statistiques de visite, émargement)
+- Les widgets de l'espace ont un onglet *Statistiques* : visites des pages du document, sans rien qui identifie une personne.
+- L'onglet *Émargement* d'une rencontre (grist-reunion, page *Rencontres*) remplit la table `Presences` d'un clic par personne : les membres attendus sont proposés d'office, et la page *Feuilles de présence* comme les indicateurs de présence en profitent.
+- Les fichiers `.grist` ne changent pas : les nouveautés viennent des widgets.
+
 ## 2026-12-03 (rencontres reliées à leur groupe)
 - `Reunions.Groupe_fiche` : la rencontre est reliée à la ligne de `Groupes` qui porte le nom choisi dans « Groupe ou instance ». Colonne calculée, ajoutée aux deux fichiers `.grist` ; le choix saisi est gardé.
 
