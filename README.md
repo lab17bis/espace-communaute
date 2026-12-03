@@ -59,7 +59,7 @@ Les réglages sont enregistrés dans le document. Ils partagent les mêmes régl
 
 ## Relié d'emblée
 
-Les deux fichiers `.grist` arrivent **reliés** : les noms saisis dans les rencontres, les points et les actions sont reliés à leur fiche de l'annuaire (`…_fiche`, `Participants_fiches`), et chaque retour est relié à son groupe (`Retours.Groupe_fiche`). Le texte saisi est toujours gardé. Dans grist-graphe, les sources de liens détectées (même groupe, présents à une même rencontre) s'ajoutent d'un clic.
+Les deux fichiers `.grist` arrivent **reliés** : les noms saisis dans les rencontres, les points et les actions sont reliés à leur fiche de l'annuaire (`…_fiche`, `Participants_fiches`), et chaque rencontre et chaque retour sont reliés à leur groupe (`Reunions.Groupe_fiche`, `Retours.Groupe_fiche`). Le texte saisi est toujours gardé. Dans grist-graphe, les sources de liens détectées (même groupe, présents à une même rencontre) s'ajoutent d'un clic.
 
 ## Données et droits d'accès
 

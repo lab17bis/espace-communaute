@@ -3,6 +3,9 @@
 Les fichiers de l'espace évoluent sans casser ce qui existe : un document déjà importé garde son fonctionnement.
 
 
+## 2026-12-03 (rencontres reliées à leur groupe)
+- `Reunions.Groupe_fiche` : la rencontre est reliée à la ligne de `Groupes` qui porte le nom choisi dans « Groupe ou instance ». Colonne calculée, ajoutée aux deux fichiers `.grist` ; le choix saisi est gardé.
+
 ## 2026-12-02 (espace relié d'emblée)
 - Fichiers `.grist` reliés d'emblée : colonnes de lien vers l'annuaire (points, actions, rencontres) et `Retours.Groupe_fiche` (le groupe choisi dans le formulaire relié à la table `Groupes`).
 
